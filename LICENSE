@@ -1,0 +1,29 @@
+Pixel Travel Pet
+Copyright (c) 2026 [Your name]
+
+This work (the skill, its scripts, the Bobo base pet and its pixel art, and the
+documentation) is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+To view a copy of this license, visit
+https://creativecommons.org/licenses/by-nc/4.0/
+
+In short (the license text above is what applies):
+- You may use, copy, share and adapt it, including making pets for yourself,
+  your family and friends.
+- You must give credit (see "How to credit" below), link to the license, and
+  say if you changed it.
+- You may not use it, or pets made with it, for commercial purposes: for
+  example selling pets, selling the skill, or making pets for paying customers
+  or for a business. For commercial use, ask the author for permission.
+
+How to credit
+- In a copy or adaptation of the skill: keep this file and add
+  "Based on Pixel Travel Pet by [Your name], https://github.com/[you]/pixel-travel-pet".
+- In a public pet: a short "Made with Pixel Travel Pet" with a link to the repository
+  in the post or page where you share it is enough.
+
+Third-party parts keep their own licenses:
+- Silkscreen font: SIL Open Font License 1.1 (pixel-travel-pet/assets/fonts/OFL.txt).
+- Weather data from Open-Meteo (https://open-meteo.com) is CC BY 4.0, and its
+  free API is for non-commercial use only.
